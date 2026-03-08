@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Schrift Vorschau</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Teste deinen Namen</h1>
+
+<input type="text" id="nameInput" placeholder="Dein Name" oninput="updateText()">
+
+<div class="preview font1">Dein Name</div>
+<div class="preview font2">Dein Name</div>
+<div class="preview font3">Dein Name</div>
+<div class="preview font4">Dein Name</div>
+<div class="preview font5">Dein Name</div>
+<div class="preview font6">Dein Name</div>
+
+<script>
+
+function updateText() {
+
+let name = document.getElementById("nameInput").value
+let previews = document.querySelectorAll(".preview")
+
+previews.forEach(p => {
+p.textContent = name
+})
+
+}
+
+</script>
+
+</body>
+</html>
