@@ -1,53 +1,60 @@
 body{
-font-family:Arial;
-text-align:center;
-padding:40px;
+  font-family: Arial;
+  text-align: center;
+  padding: 40px;
+  background: #f5f5f5;
+}
+
+h1{
+  margin-bottom: 30px;
 }
 
 input{
-padding:10px;
-font-size:20px;
-margin-bottom:30px;
+  padding: 12px;
+  font-size: 20px;
+  margin-bottom: 40px;
 }
 
 .preview{
-font-size:40px;
-margin:20px;
+  font-size: 45px;
+  margin: 20px;
+}
+
+/* Schriftarten direkt im Root-Verzeichnis */
+
+@font-face{
+  font-family: font1;
+  src: url("font1.ttf");
 }
 
 @font-face{
-font-family:font1;
-src:url("fonts/font1.ttf");
+  font-family: font2;
+  src: url("font2.ttf");
 }
 
 @font-face{
-font-family:font2;
-src:url("fonts/font2.ttf");
+  font-family: font3;
+  src: url("font3.ttf");
 }
 
 @font-face{
-font-family:font3;
-src:url("fonts/font3.ttf");
+  font-family: font4;
+  src: url("font4.otf");
 }
 
 @font-face{
-font-family:font4;
-src:url("fonts/font4.ttf");
+  font-family: font5;
+  src: url("font5.otf");
 }
 
 @font-face{
-font-family:font5;
-src:url("fonts/font5.ttf");
+  font-family: font6;
+  src: url("font6.otf");
 }
 
-@font-face{
-font-family:font6;
-src:url("fonts/font6.ttf");
-}
-
-.font1{font-family:font1;}
-.font2{font-family:font2;}
-.font3{font-family:font3;}
-.font4{font-family:font4;}
-.font5{font-family:font5;}
-.font6{font-family:font6;}
+.font1{ font-family: font1; }
+.font2{ font-family: font2; }
+.font3{ font-family: font3; }
+.font4{ font-family: font4; }
+.font5{ font-family: font5; }
+.font6{ font-family: font6; }
